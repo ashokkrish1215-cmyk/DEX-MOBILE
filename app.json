@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "DEX MOBILE",
+    "slug": "dex-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dex.mobile"
+    },
+    "android": {
+      "package": "com.dex.mobile"
+    }
+  }
+}
