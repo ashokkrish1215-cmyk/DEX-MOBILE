@@ -5,199 +5,106 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090713">
-<title>DEX MOBILE CLIENT</title>
+<title>DEX MOBILE — Official</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#090713;color:white;
+ font-family:Arial,sans-serif;
 }
-
-body {
-  background: #090713;
-  color: white;
-  font-family: Arial, sans-serif;
+header{
+ display:flex;justify-content:space-between;
+ align-items:center;padding:22px 7%;
+ background:#0d0917;
+ border-bottom:1px solid #302044;
+ position:sticky;top:0;z-index:10;
 }
-
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 22px 7%;
-  border-bottom: 1px solid #292039;
+.logo{font-size:23px;font-weight:900;letter-spacing:2px}
+.logo span{color:#a855f7}
+nav a{
+ color:#ccc;text-decoration:none;
+ margin-left:20px;font-size:13px
 }
-
-.logo {
-  color: #a855f7;
-  font-size: 23px;
-  font-weight: 900;
-  letter-spacing: 2px;
+.hero{
+ min-height:570px;display:flex;
+ flex-direction:column;justify-content:center;
+ align-items:center;text-align:center;
+ padding:60px 20px;
+ background:radial-gradient(ellipse,#40116a 0%,#190d2b 45%,#090713 80%);
 }
-
-nav a {
-  color: #ddd;
-  text-decoration: none;
-  margin-left: 18px;
-  font-size: 14px;
+.tag{
+ border:1px solid #a855f7;color:#d8b4fe;
+ padding:9px 17px;border-radius:30px;
+ font-size:11px;letter-spacing:2px;
+ margin-bottom:25px
 }
-
-.hero {
-  min-height: 590px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 60px 20px;
-  background:
-    radial-gradient(ellipse at center, #35105e 0%, #160b29 40%, #090713 75%);
+.hero h1{font-size:clamp(48px,10vw,90px);font-weight:900}
+.hero h1 span{color:#a855f7}
+.hero p{
+ max-width:560px;color:#c4b5d4;
+ line-height:1.8;margin:22px 0 30px
 }
-
-.tag {
-  color: #c084fc;
-  border: 1px solid #8b5cf6;
-  padding: 9px 17px;
-  border-radius: 30px;
-  font-size: 12px;
-  letter-spacing: 2px;
-  margin-bottom: 25px;
+.btn{
+ display:inline-block;padding:15px 28px;
+ background:linear-gradient(135deg,#a855f7,#6d28d9);
+ border-radius:9px;color:white;
+ text-decoration:none;font-weight:bold;
+ box-shadow:0 0 25px #9333ea55
 }
-
-.hero h1 {
-  font-size: clamp(45px, 10vw, 85px);
-  font-weight: 900;
-  letter-spacing: 3px;
+section{padding:75px 7%;text-align:center}
+.heading{font-size:34px;margin-bottom:14px}
+.heading span{color:#a855f7}
+.sub{color:#9990aa;line-height:1.8;margin-bottom:40px}
+.cards{
+ display:grid;grid-template-columns:
+ repeat(auto-fit,minmax(220px,1fr));gap:20px
 }
-
-.hero h1 span {
-  color: #a855f7;
+.card{
+ background:#151020;border:1px solid #302044;
+ border-radius:15px;padding:30px 22px;
+ text-align:left;transition:.25s
 }
-
-.hero p {
-  color: #c4b5d4;
-  max-width: 550px;
-  line-height: 1.8;
-  margin: 22px 0 30px;
+.card:hover{transform:translateY(-5px);border-color:#a855f7}
+.icon{font-size:35px;margin-bottom:20px}
+.card h3{color:#d8b4fe;margin-bottom:13px}
+.card p{color:#aaa1b9;line-height:1.7;font-size:14px}
+.download{background:linear-gradient(#110b1e,#090713)}
+.platform{
+ background:#151020;border:1px solid #492b63;
+ border-radius:16px;padding:35px 20px
 }
-
-.button {
-  display: inline-block;
-  background: linear-gradient(135deg, #9333ea, #6d28d9);
-  color: white;
-  text-decoration: none;
-  padding: 15px 28px;
-  border-radius: 9px;
-  font-weight: bold;
-  box-shadow: 0 0 25px #9333ea55;
+.platform h3{font-size:24px;margin-bottom:12px}
+.platform p{color:#aaa;line-height:1.7}
+.status{
+ display:inline-block;margin-top:22px;
+ padding:9px 16px;border-radius:30px;
+ background:#392813;color:#facc15;font-size:12px;
+ font-weight:bold
 }
-
-section {
-  padding: 75px 7%;
-  text-align: center;
+.version{
+ display:inline-block;padding:7px 13px;
+ border-radius:20px;background:#28153e;
+ color:#d8b4fe;font-size:12px;margin-bottom:15px
 }
-
-.section-title {
-  font-size: 32px;
-  margin-bottom: 15px;
+.update{
+ background:#151020;border:1px solid #302044;
+ padding:25px;border-radius:14px;text-align:left
 }
-
-.section-title span {
-  color: #a855f7;
+.update p{color:#aaa;line-height:1.7;margin-top:10px}
+.community{
+ background:radial-gradient(ellipse,#29113f,#090713)
 }
-
-.subtitle {
-  color: #9990aa;
-  margin-bottom: 40px;
-  line-height: 1.7;
+footer{
+ padding:30px;text-align:center;
+ border-top:1px solid #302044;color:#777;font-size:13px
 }
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.card {
-  background: #151020;
-  border: 1px solid #302044;
-  border-radius: 15px;
-  padding: 30px 22px;
-  text-align: left;
-  transition: .25s;
-}
-
-.card:hover {
-  border-color: #a855f7;
-  transform: translateY(-5px);
-}
-
-.card .icon {
-  font-size: 32px;
-  margin-bottom: 20px;
-}
-
-.card h3 {
-  margin-bottom: 12px;
-  color: #d8b4fe;
-}
-
-.card p {
-  color: #aaa1b9;
-  line-height: 1.7;
-  font-size: 14px;
-}
-
-.download {
-  background: linear-gradient(180deg, #110b1e, #090713);
-}
-
-.platform {
-  background: #151020;
-  border: 1px solid #39234e;
-  padding: 35px;
-  border-radius: 15px;
-}
-
-.status {
-  display: inline-block;
-  margin-top: 20px;
-  color: #facc15;
-  background: #3a2b12;
-  padding: 8px 15px;
-  border-radius: 20px;
-  font-size: 12px;
-}
-
-footer {
-  border-top: 1px solid #292039;
-  padding: 30px 15px;
-  text-align: center;
-  color: #777;
-  font-size: 13px;
-}
-
-footer span {
-  color: #a855f7;
-}
-
-@media(max-width: 600px) {
-  header {
-    padding: 20px;
-  }
-
-  nav a {
-    margin-left: 9px;
-    font-size: 12px;
-  }
-
-  .hero {
-    min-height: 520px;
-  }
-
-  section {
-    padding: 60px 20px;
-  }
+footer span{color:#a855f7}
+@media(max-width:600px){
+ header{padding:18px 15px}
+ nav a{margin-left:10px;font-size:11px}
+ section{padding:60px 20px}
 }
 </style>
 </head>
@@ -205,90 +112,106 @@ footer span {
 <body>
 
 <header>
-  <div class="logo">DEX MOBILE</div>
-  <nav>
-    <a href="#features">Features</a>
-    <a href="#download">Download</a>
-  </nav>
+ <div class="logo">DEX <span>MOBILE</span></div>
+ <nav>
+  <a href="#features">Features</a>
+  <a href="#download">Download</a>
+  <a href="#updates">Updates</a>
+ </nav>
 </header>
 
 <div class="hero">
-  <div class="tag">NEXT GENERATION MOBILE PROJECT</div>
-
-  <h1>DEX <span>MOBILE</span></h1>
-
-  <p>
-    A new mobile client project built with a futuristic
-    design and a vision for a better mobile experience.
-  </p>
-
-  <a href="#features" class="button">EXPLORE DEX</a>
+ <div class="tag">OFFICIAL DEX MOBILE PROJECT</div>
+ <h1>DEX <span>MOBILE</span></h1>
+ <p>
+  A next-generation mobile client project.
+  Built around a futuristic design and a vision
+  for iOS and Android.
+ </p>
+ <a href="#download" class="btn">EXPLORE DOWNLOADS ↓</a>
 </div>
 
 <section id="features">
-  <h2 class="section-title">DEX <span>FEATURES</span></h2>
-  <p class="subtitle">
-    Discover what we're building.
-  </p>
+ <h2 class="heading">OUR <span>FEATURES</span></h2>
+ <p class="sub">The vision behind DEX MOBILE.</p>
 
-  <div class="cards">
-
-    <div class="card">
-      <div class="icon">📱</div>
-      <h3>Mobile Focused</h3>
-      <p>Designed with mobile users and touch-friendly navigation in mind.</p>
-    </div>
-
-    <div class="card">
-      <div class="icon">⚡</div>
-      <h3>Modern Experience</h3>
-      <p>A clean interface with a futuristic visual identity.</p>
-    </div>
-
-    <div class="card">
-      <div class="icon">🎨</div>
-      <h3>Custom Design</h3>
-      <p>Purple and black branding with a professional appearance.</p>
-    </div>
-
-    <div class="card">
-      <div class="icon">🔄</div>
-      <h3>Cross Platform</h3>
-      <p>Our project vision includes both iOS and Android.</p>
-    </div>
-
+ <div class="cards">
+  <div class="card">
+   <div class="icon">📱</div>
+   <h3>Mobile First</h3>
+   <p>A mobile-focused interface designed for touch screens.</p>
   </div>
+  <div class="card">
+   <div class="icon">⚡</div>
+   <h3>Modern Design</h3>
+   <p>A clean and futuristic experience with purple styling.</p>
+  </div>
+  <div class="card">
+   <div class="icon">🔒</div>
+   <h3>Safety Focus</h3>
+   <p>Our goal is a responsible and transparent client experience.</p>
+  </div>
+  <div class="card">
+   <div class="icon">🌐</div>
+   <h3>Cross Platform</h3>
+   <p>Development vision for both iOS and Android.</p>
+  </div>
+ </div>
 </section>
 
 <section class="download" id="download">
-  <h2 class="section-title">GET <span>DEX MOBILE</span></h2>
+ <h2 class="heading">DOWNLOAD <span>DEX</span></h2>
+ <p class="sub">Choose your mobile platform.</p>
 
-  <p class="subtitle">
-    We're working towards our first public release.
-  </p>
-
-  <div class="cards">
-
-    <div class="platform">
-      <div class="icon">🍎</div>
-      <h3>iOS</h3>
-      <p>iPhone support is planned.</p>
-      <div class="status">COMING SOON</div>
-    </div>
-
-    <div class="platform">
-      <div class="icon">🤖</div>
-      <h3>ANDROID</h3>
-      <p>Android support is planned.</p>
-      <div class="status">COMING SOON</div>
-    </div>
-
+ <div class="cards">
+  <div class="platform">
+   <div class="icon">🍎</div>
+   <h3>iOS VERSION</h3>
+   <p>For iPhone and supported Apple devices.</p>
+   <div class="status">COMING SOON</div>
   </div>
+
+  <div class="platform">
+   <div class="icon">🤖</div>
+   <h3>ANDROID VERSION</h3>
+   <p>For supported Android devices.</p>
+   <div class="status">COMING SOON</div>
+  </div>
+ </div>
+</section>
+
+<section id="updates">
+ <h2 class="heading">LATEST <span>UPDATES</span></h2>
+ <p class="sub">Development and release information.</p>
+
+ <div class="cards">
+  <div class="update">
+   <div class="version">WEBSITE V2</div>
+   <h3>Website Upgrade</h3>
+   <p>New design, platform sections and version information.</p>
+  </div>
+
+  <div class="update">
+   <div class="version">CLIENT V1.0</div>
+   <h3>Development</h3>
+   <p>DEX MOBILE client development is in progress.</p>
+  </div>
+ </div>
+</section>
+
+<section class="community">
+ <h2 class="heading">WELCOME TO <span>DEX</span></h2>
+ <p class="sub">
+  Follow the project as development continues.
+  Official release links will appear here when ready.
+ </p>
 </section>
 
 <footer>
-  <p>© 2026 <span>DEX MOBILE CLIENT</span></p>
-  <p style="margin-top:10px;">Independent project. Not affiliated with Roblox Corporation.</p>
+ <p>© 2026 <span>DEX MOBILE CLIENT</span></p>
+ <p style="margin-top:10px">
+  Independent project. Not affiliated with Roblox Corporation.
+ </p>
 </footer>
 
 </body>
